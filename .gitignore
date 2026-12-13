@@ -1,0 +1,6 @@
+data/
+khabarsanj/
+khabarsanj_windows.py
+.ipynb_checkpoints/
+__pycache__/
+.venv/
